@@ -1,6 +1,6 @@
 // Torren Moore
-// Date: 12/09/2026
-// SDC320L Course Project - Week 4 Demo
+// Date: 12/13/2026
+// Inkwell Staff Manager - Final Project
 // File: EmployeeRepository.cs
 // Purpose: EmployeeRepository is the only class that talks to the SQLite
 //          database. It performs all four CRUD operations (Create, Read,

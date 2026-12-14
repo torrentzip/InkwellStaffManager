@@ -1,6 +1,6 @@
 // Torren Moore
-// Date: 11/25/2026
-// SDC320L Course Project - Week 2 Demo
+// Date: 12/13/2026
+// Inkwell Staff Manager - Final Project
 // File: IPayable.cs
 // Purpose: IPayable is an INTERFACE. It defines what anything that can be
 //          paid must be able to do. The payroll report only needs to know

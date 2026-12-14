@@ -1,6 +1,6 @@
 // Torren Moore
-// Date: 12/09/2026
-// SDC320L Course Project - Week 3 Demo
+// Date: 12/13/2026
+// Inkwell Staff Manager - Final Project
 // File: Employee.cs
 // Purpose: Employee is the abstract base class for all studio employees. In
 //          Week 3 it demonstrates ABSTRACTION (abstract properties and methods

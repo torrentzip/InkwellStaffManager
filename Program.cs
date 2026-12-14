@@ -1,15 +1,16 @@
 // Torren Moore
-// Date: 12/09/2026
-// SDC320L Course Project - Week 4 Demo
+// Date: 12/13/2026
+// Inkwell Staff Manager - Final Project
 // File: Program.cs
-// Purpose: Runs the Inkwell Studio Staff Manager for Project Week 4. It shows a
-//          welcome message and a menu that lets the user Create, Read, Update,
-//          and Delete employees stored in a SQLite database, and run the
-//          payroll report, staff directory, and paystub from the saved data.
-//          It builds on the Week 3 abstraction, constructors, and access
-//          specifiers: Program only works with the abstract Employee type, the
-//          constructors check every new employee, and all database code is
-//          kept private inside EmployeeRepository.
+// Purpose: Runs the Inkwell Studio Staff Manager. It shows a welcome message
+//          and a menu that lets the user Create, Read, Update, and Delete
+//          employees stored in a SQLite database, and run the payroll report,
+//          staff directory, and paystub from the saved data. The menu repeats
+//          until the user quits. It brings together every concept in the
+//          project: Program only works with the abstract Employee type
+//          (abstraction and inheritance), reports use the IPayable interface
+//          (polymorphism), constructors check every new employee, and all
+//          database code is kept private inside EmployeeRepository.
 
 using System;
 using System.Collections.Generic;
@@ -90,8 +91,8 @@ public class Program
     private static void ShowWelcome()
     {
         Console.WriteLine("==================================================");
-        Console.WriteLine(" PROJECT WEEK 4");
-        Console.WriteLine(" Database Interactions: SQLite and CRUD");
+        Console.WriteLine(" FINAL PROJECT");
+        Console.WriteLine(" Employee Management with C# and SQLite");
         Console.WriteLine(" Inkwell Studio Staff Manager");
         Console.WriteLine(" By Torren Moore");
         Console.WriteLine("==================================================");

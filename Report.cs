@@ -1,6 +1,6 @@
 // Torren Moore
-// Date: 12/09/2026
-// SDC320L Course Project - Week 3 Demo
+// Date: 12/13/2026
+// Inkwell Staff Manager - Final Project
 // File: Report.cs
 // Purpose: Report is an abstract base class for every printed report in the
 //          Staff Manager. It demonstrates ABSTRACTION a second time (apart from

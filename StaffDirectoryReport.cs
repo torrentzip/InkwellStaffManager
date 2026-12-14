@@ -1,6 +1,6 @@
 // Torren Moore
-// Date: 12/09/2026
-// SDC320L Course Project - Week 3 Demo
+// Date: 12/13/2026
+// Inkwell Staff Manager - Final Project
 // File: StaffDirectoryReport.cs
 // Purpose: StaffDirectoryReport prints every employee's name, type, duties, and
 //          contact info. It is a second class that extends the abstract Report

@@ -1,0 +1,11 @@
+# Build output
+bin/
+obj/
+
+# The SQLite database is created when the program runs
+*.db
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user

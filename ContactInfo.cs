@@ -1,6 +1,6 @@
 // Torren Moore
-// Date: 12/09/2026
-// SDC320L Course Project - Week 3 Demo
+// Date: 12/13/2026
+// Inkwell Staff Manager - Final Project
 // File: ContactInfo.cs
 // Purpose: ContactInfo stores an employee's phone, email, and city. It is used
 //          for composition (every Employee has a ContactInfo). In Week 3 it

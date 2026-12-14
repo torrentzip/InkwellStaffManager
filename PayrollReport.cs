@@ -1,6 +1,6 @@
 // Torren Moore
-// Date: 12/09/2026
-// SDC320L Course Project - Week 3 Demo
+// Date: 12/13/2026
+// Inkwell Staff Manager - Final Project
 // File: PayrollReport.cs
 // Purpose: PayrollReport builds and prints the weekly payroll. It extends the
 //          abstract Report class (ABSTRACTION) and only knows about the
