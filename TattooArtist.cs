@@ -101,7 +101,7 @@ public class TattooArtist : Employee
     {
         if (rate < 0m || rate > 1m)
         {
-            throw new ArgumentException("Commission rate must be between 0 and 1 (for example 0.60 for 60%).");
+            throw new ArgumentException("Commission rate must be between 0% and 100%.");
         }
     }
 }
